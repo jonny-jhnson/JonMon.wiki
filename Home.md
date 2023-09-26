@@ -30,7 +30,11 @@ These services do not persist on boot. It is suggested if you want to run JonMon
 # Uninstall
 * Run `JonMon-Service.exe -u`
 
-**Note: When uninstalling make sure the event viewer application is closed, otherwise the ETW manifest file won't uninstall correctly.**
+# Recommended Usage:
+* Install JonMon 
+* Execute behavior
+* Uninstall JonMon 
+Events will stay within the Even-Viewer after removing JonMon. Due to JonMon not being tested over long periods of time, it is suggested to do a short collection. 
 
 # Compilation
 If you want to compile JonMon do the following: 

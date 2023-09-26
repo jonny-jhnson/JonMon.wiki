@@ -30,7 +30,7 @@ These services do not persist on boot. It is suggested if you want to run JonMon
 # Uninstall
 * Run `JonMon-Service.exe -u`
 
-# Recommended Usage:
+# Recommended Usage
 * Install JonMon 
 * Execute behavior
 * Uninstall JonMon 

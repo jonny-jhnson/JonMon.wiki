@@ -5,7 +5,7 @@ JonMon is a telemetry sensor suite that was developed to help bring insight into
 3. The user-mode application - JonMon-Service. JonMon-Service installs as a service and is used as an ETW consumer for various providers. 
 4. The JonMon ETW Provider - jonmon.man & jonmon.dll. The JonMon provider is a manifest-based provider that is used by both the kernel-mode and user-mode components to log actions they have found. Logs can be found in the EventViewer under `Applications and ServiceLogs\JonMon\Operational`. 
 
-![JonMon](https://github.com/jsecurity101/JonMon/assets/29631806/f6936332-b3e3-4986-9343-783fb477ff2d)
+![image](https://github.com/jsecurity101/JonMon/assets/29631806/64d3773b-267b-4c18-b794-37a89b1eba19)
 
 
 # Installation

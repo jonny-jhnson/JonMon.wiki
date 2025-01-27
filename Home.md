@@ -21,6 +21,7 @@ Support for ARM64:
 *  Turn testsigning on - `bcdedit /set TESTSIGNING on`. Turning on DEBUG would help me narrow down any issues you have as well. To do this please input `bcdedit /set DEBUG on`
 *  Restart Computer
 *  Go to JonMon directory
+*  Update JonMon Config
 *  Install JonMon via `JonMon-Service.exe -i`
 
 2 services will be created for you: 

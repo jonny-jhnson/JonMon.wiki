@@ -5,12 +5,15 @@ JonMon is a telemetry sensor suite that was developed to help bring insight into
 3. The user-mode application - JonMon-Service. JonMon-Service installs as a service and is used as an ETW consumer for various providers. 
 4. The JonMon ETW Provider - jonmon.man & jonmon.dll. The JonMon provider is a manifest-based provider that is used by both the kernel-mode and user-mode components to log actions they have found. Logs can be found in the EventViewer under `Applications and ServiceLogs\JonMon\Operational`. 
 
-![image](https://github.com/jsecurity101/JonMon/assets/29631806/ca0ecf2d-8445-4ddd-acb8-903704b74577)
+![JonMonv2 0-official](https://github.com/user-attachments/assets/071b9861-874d-400d-9416-d1005dace732)
 
 # Installation
 ## OS Support
-**Minimum OS: Win10 - 19045.2486**
-* Does support Win11. 
+Support for x64: 
+10.0.19045 - 10.0.26100
+
+Support for ARM64: 
+10.0.22621 - 10.0.26100
 
 ## Instructions
 *  Download JonMon from the Release menu
@@ -34,16 +37,6 @@ These services do not persist on boot. It is suggested if you want to run JonMon
 * Execute behavior
 * Uninstall JonMon 
 Events will stay within the Even-Viewer after removing JonMon. Due to JonMon not being tested over long periods of time, it is suggested to do a short collection. 
-
-# Compilation
-If you want to compile JonMon do the following: 
-* Go in the JonMonProvider directory and run the following: 
-> - `mc.exe -km JonMon.man`
-> - `rc.exe jonmon.rc`
-> - `link.exe /noentry /machine:x64 /dll /out:jonmon.dll .\jonmon.res`
-* Load up JonMon in Visual Studio
-* Include "jtime.h" (within the JonMon directory) in JonMon.h within the JonMonProvider
-* Build solution
 
 # Event Mapping
 Please see [EventMapping](https://github.com/jsecurity101/JonMon/wiki/Event-Mapping) for all questions regarding events that JonMon collects, as well as any tuning that is being done. 
